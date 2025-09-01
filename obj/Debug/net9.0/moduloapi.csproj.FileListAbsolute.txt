@@ -31,3 +31,4 @@ C:\cursos\dio\moduloapi\obj\Debug\net9.0\refint\moduloapi.dll
 C:\cursos\dio\moduloapi\obj\Debug\net9.0\moduloapi.pdb
 C:\cursos\dio\moduloapi\obj\Debug\net9.0\moduloapi.genruntimeconfig.cache
 C:\cursos\dio\moduloapi\obj\Debug\net9.0\ref\moduloapi.dll
+C:\cursos\dio\moduloapi\obj\Debug\net9.0\moduloapi.sourcelink.json
