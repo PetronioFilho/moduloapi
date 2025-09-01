@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "/JqD4jgkvas=",
+  "success": true,
+  "projectFilePath": "C:\\cursos\\dio\\moduloapi\\moduloapi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\campo\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\campo\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\campo\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\9.0.4\\swashbuckle.aspnetcore.swaggerui.9.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
